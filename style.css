@@ -25,7 +25,7 @@
 
 * { box-sizing: border-box; margin: 0; }
 body { background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--sans); overflow-wrap: break-word; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text-wrap: balance; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text-wrap: balance; }
 h1 { font-size: 1.9rem; letter-spacing: -.01em; }
 h2 { font-size: 1.5rem; }
 h3 { font-size: 1.2rem; }
@@ -95,7 +95,17 @@ h2:focus { outline: none; }
   .projects img { margin: .3rem 0 0; }
 }
 
-.dates, .place { color: var(--soft); }
+/* Publications: year, then title, authors and venue. */
+.heading-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; margin-bottom: 1.25rem; }
+.section .heading-row h2 { margin-bottom: 0; }
+.heading-row a, .publications a { text-decoration: none; }
+.heading-row a:hover, .publications a:hover { text-decoration: underline; }
+.publications { display: grid; gap: 1rem; margin-top: .85rem; }
+.publications + h3 { margin-top: 2rem; }
+.publications li { display: grid; grid-template-columns: 3.75rem minmax(0, 1fr); align-items: baseline; }
+.publications h4 { font-size: 1.05rem; line-height: 1.35; text-wrap: pretty; }
+.publications p { max-width: none; line-height: 1.5; }
+.year, .dates, .place { color: var(--soft); }
 .place + p { margin-top: .5rem; }
 
 /* Phones and small tablets: the sidebar becomes a header at the top. */
