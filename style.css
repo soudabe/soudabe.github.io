@@ -108,13 +108,15 @@ h2:focus { outline: none; }
 /* Experience: title and organization left, dates right, bullets below. */
 .category + .category { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .job { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: baseline; margin-top: .85rem; }
-.job + .job { margin-top: 1.25rem; }
+.job + .job { margin-top: 1rem; }
 .job h4 { font-size: 1.05rem; line-height: 1.35; }
 .job p, .job ul { max-width: none; line-height: 1.5; }
 .job .when { grid-column: 2; color: var(--soft); text-align: right; }
-.job .place, .job .course, .job ul { grid-column: 1 / -1; margin-top: 0; }
+.job .place, .job .course, .job .focus, .job ul { grid-column: 1 / -1; margin-top: 0; }
 .job ul { margin-top: .3rem; padding-left: 1.15rem; list-style: disc; }
+.job .focus { margin-top: .4rem; }
 .job li::marker { color: var(--accent); }
+@media (max-width: 30rem) { .job .when { grid-column: 1 / -1; text-align: left; } }
 
 .year, .dates, .place { color: var(--soft); }
 .place + p { margin-top: .5rem; }
