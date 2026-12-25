@@ -67,6 +67,8 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 .section + .section { border-top: 1px solid var(--line); }
 .section h2 { margin-bottom: 1.5rem; }
 .about { display: grid; gap: 1rem; font-size: 1.1rem; }
+.topics { display: grid; gap: 2.25rem; }
+.topics p { margin-top: .75rem; }
 .entries { display: grid; gap: 2.25rem; }
 .entries li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
 .dates, .place { color: var(--soft); }
