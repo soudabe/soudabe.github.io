@@ -75,6 +75,8 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 .entries > li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
 .projects { gap: 3rem; }
 .projects p + p, .projects ul { margin-top: .75rem; }
+.projects > li { align-items: start; }
+.projects img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; margin-bottom: 1.25rem; border-radius: 6px; }
 .projects .place { margin-top: .25rem; }
 .projects ul { display: grid; gap: .35rem; max-width: 62ch; padding-left: 1.25rem; list-style: disc; }
 .projects ul + p { margin-top: 1rem; }
