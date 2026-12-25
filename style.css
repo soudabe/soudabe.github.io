@@ -47,6 +47,7 @@ body { display: grid; grid-template-columns: 18rem minmax(0, 1fr); }
 }
 .sidebar a { display: inline-block; padding-block: .35rem; color: inherit; }
 .sidebar :focus-visible { outline-color: var(--paper); }
+.identity img { display: block; width: 8rem; height: 8rem; margin-bottom: 1rem; border-radius: 50%; }
 .identity p { margin-top: .4rem; color: var(--tint); }
 nav { display: grid; justify-items: start; }
 nav a { font-size: 1.05rem; text-decoration: none; }
@@ -122,10 +123,18 @@ h2:focus { outline: none; }
 .year, .dates, .place { color: var(--soft); }
 .place + p { margin-top: .5rem; }
 
+/* Short laptop windows: a tighter sidebar keeps the contact links in view. */
+@media (min-width: 52.01rem) and (max-height: 46rem) {
+  .identity img { width: 4.25rem; height: 4.25rem; margin-bottom: .5rem; }
+  .sidebar a { padding-block: .12rem; }
+}
+
 /* Phones and small tablets: the sidebar becomes a header at the top. */
 @media (max-width: 52rem) {
   body { grid-template-columns: minmax(0, 1fr); }
   .sidebar { position: static; height: auto; display: grid; gap: 1rem; padding: 1.5rem 1.25rem; }
+  .identity { display: flex; align-items: center; gap: 1rem; }
+  .identity img { flex: none; width: 5.5rem; height: 5.5rem; margin: 0; }
   nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
   .links { margin-top: 0; padding-top: .75rem; border-top: 1px solid var(--soft); }
 }
