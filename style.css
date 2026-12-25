@@ -109,7 +109,7 @@ h2:focus { outline: none; }
 .category + .category { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .job { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: baseline; margin-top: .85rem; }
 .job + .job { margin-top: 1rem; }
-.job h4 { font-size: 1.05rem; line-height: 1.35; }
+.job h3, .job h4 { font-size: 1.05rem; line-height: 1.35; }
 .job p, .job ul { max-width: none; line-height: 1.5; }
 .job .when { grid-column: 2; color: var(--soft); text-align: right; }
 .job .place, .job .course, .job .focus, .job ul { grid-column: 1 / -1; margin-top: 0; }
