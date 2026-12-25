@@ -2,8 +2,8 @@
 
 A plain HTML and CSS site; there is nothing to install or build.
 
-- `index.html`: all the text. Anything in `[square brackets]` is a placeholder.
+- `index.html`: all the text. Replace the placeholder wording ("Your Name", "Project title", "Year") with real content.
 - `style.css`: the design. Colors are at the top.
-- `fonts/`: the site's fonts, Young Serif and Instrument Sans, with their licenses.
+- `fonts/`: the site's fonts, Source Serif 4 and Instrument Sans, with their licenses.
 
 Open `index.html` in a browser to preview it.
