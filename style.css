@@ -99,6 +99,16 @@ h2:focus { outline: none; }
   .projects img { margin: .3rem 0 0; }
 }
 
+/* Technical expertise: a plain two-column table. */
+.interests + h3 { margin-top: 1.25rem; }
+.expertise { width: 100%; table-layout: fixed; max-width: 50rem; border-collapse: collapse; line-height: 1.5; }
+.expertise th, .expertise td { padding: .45rem 1.5rem .45rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.expertise th { font-weight: 600; }
+.expertise th:first-child { width: 12rem; }
+.expertise td { padding-right: 0; }
+.expertise thead th { color: var(--soft); font-weight: 400; }
+@media (max-width: 30rem) { .expertise th:first-child { width: 8.75rem; padding-right: .5rem; } }
+
 /* Publications: year, then title, authors and venue. */
 .heading-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; margin-bottom: 1.25rem; }
 .section .heading-row h2 { margin-bottom: 0; }
