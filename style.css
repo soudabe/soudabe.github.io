@@ -48,10 +48,14 @@ body { display: grid; grid-template-columns: 18rem minmax(0, 1fr); }
 .sidebar a { display: inline-block; padding-block: .35rem; color: inherit; }
 .sidebar :focus-visible { outline-color: var(--paper); }
 .identity img { display: block; width: 8rem; height: 8rem; margin-bottom: 1rem; border-radius: 50%; }
+.identity h1 { font-family: var(--sans); font-size: 1.5rem; }
+.identity p { margin-top: .4rem; font-size: .9rem; line-height: 1.4; color: var(--tint); }
+.sidebar nav { padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / .25); }
+.sidebar nav a { padding-block: .2rem; }
 nav { display: grid; justify-items: start; }
 nav a { font-size: 1.05rem; text-decoration: none; }
-nav a:hover, nav a[aria-current] { text-decoration: underline; }
-nav a[aria-current] { font-weight: 600; text-decoration-thickness: 2px; }
+nav a:hover { text-decoration: underline; }
+nav a[aria-current] { font-weight: 600; }
 .links { display: grid; justify-items: start; margin-top: auto; }
 .links a { display: inline-flex; align-items: center; gap: .6rem; font-size: .95rem; text-decoration: none; }
 .links a:hover span { text-decoration: underline; }
@@ -124,8 +128,11 @@ h2:focus { outline: none; }
 
 /* Short laptop windows: a tighter sidebar keeps the contact links in view. */
 @media (min-width: 52.01rem) and (max-height: 46rem) {
+  .sidebar { gap: .9rem; padding-block: 1.25rem; }
+  .sidebar nav { padding-top: .75rem; }
   .identity img { width: 4.25rem; height: 4.25rem; margin-bottom: .5rem; }
-  .sidebar a { padding-block: .12rem; }
+  .sidebar a, .sidebar nav a { padding-block: .1rem; }
+  .identity p { margin-top: .15rem; }
 }
 
 /* Phones and small tablets: the sidebar becomes a header at the top. */
@@ -143,5 +150,6 @@ h2:focus { outline: none; }
 @media print {
   body { display: block; }
   .sidebar { position: static; height: auto; padding: 0; background: none; color: var(--ink); }
-  nav { display: none; }
+  .identity p { color: var(--soft); }
+  .sidebar nav { display: none; }
 }
