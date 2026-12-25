@@ -65,7 +65,7 @@ main { width: 100%; max-width: 72rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 .section + .section { border-top: 1px solid var(--line); }
 .section h2 { margin-bottom: 1.5rem; }
 .about { display: grid; gap: 1rem; }
-.research { display: grid; gap: 1rem; margin-top: 2.25rem; }
+.research { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 2.25rem; }
 .research ul { display: grid; gap: .75rem; max-width: 62ch; padding-left: 1.25rem; list-style: disc; }
 .research .interests { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .4rem 2.5rem; max-width: 50rem; }
 .research li::marker { color: var(--accent); }
