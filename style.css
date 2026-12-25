@@ -112,9 +112,10 @@ h2:focus { outline: none; }
 .job h3, .job h4 { font-size: 1.05rem; line-height: 1.35; }
 .job p, .job ul { max-width: none; line-height: 1.5; }
 .job .when { grid-column: 2; color: var(--soft); text-align: right; }
-.job .place, .job .course, .job .focus, .job ul { grid-column: 1 / -1; margin-top: 0; }
+.job .place, .job .course, .job .focus, .job .detail, .job ul { grid-column: 1 / -1; margin-top: 0; }
 .job ul { margin-top: .3rem; padding-left: 1.15rem; list-style: disc; }
 .job .focus { margin-top: .4rem; }
+.job .detail { margin-top: .3rem; }
 .job li::marker { color: var(--accent); }
 @media (max-width: 30rem) { .job .when { grid-column: 1 / -1; text-align: left; } }
 
