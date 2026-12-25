@@ -1,0 +1,115 @@
+@font-face {
+  font-family: "Young Serif";
+  src: url("fonts/young-serif.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* Change the site's colors here. */
+:root {
+  --paper: #f8e9e2;
+  --panel: #efd3c8;
+  --ink: #35182a;
+  --soft: #6f4a5a;
+  --accent: #9c2448;
+  --gold: #f3b95f;
+  --serif: "Young Serif", Georgia, serif;
+  --sans: "Instrument Sans", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 var(--sans);
+  overflow-wrap: break-word;
+}
+.wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.15; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); }
+h3 { font-size: 1.4rem; }
+p { max-width: 60ch; text-wrap: pretty; }
+ul, ol { list-style: none; padding: 0; }
+a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { color: var(--accent); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+section, footer, .bio { scroll-margin-top: 1.5rem; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; padding: .5rem 1rem; background: var(--ink); color: var(--paper); }
+
+.site-header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+  gap: .25rem 2rem; padding-block: 1.5rem;
+}
+.name { font: 1.3rem var(--serif); text-decoration: none; }
+nav { display: flex; gap: 1.5rem; }
+nav a { padding-block: .5rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+/* Introduction */
+.intro {
+  display: grid; grid-template-columns: 1.65fr 1fr; grid-template-rows: auto 1fr;
+  gap: 2.5rem clamp(2rem, 6vw, 5rem); padding-block: clamp(2rem, 5vw, 4rem) clamp(4rem, 9vw, 7rem);
+}
+h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.015em; }
+.portrait { align-self: start; grid-column: 2; grid-row: 1 / 3; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 50% 50% 0 0 / 40% 40% 0 0; }
+.bio { display: grid; gap: 1rem; align-content: start; }
+.lead { font-size: 1.3rem; line-height: 1.5; }
+.placeholder { display: grid; place-items: center; background: var(--gold); color: var(--ink); }
+
+/* Work */
+.work { background: var(--panel); padding-block: clamp(3.5rem, 8vw, 6rem); }
+.feature { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: end; margin-top: 2rem; }
+.feature-image { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--accent); color: var(--paper); }
+.feature h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.feature p { margin-top: 1rem; }
+.projects { margin-top: 3.5rem; }
+.projects li {
+  display: grid; grid-template-columns: 1.1fr 1.5fr 9rem; gap: .5rem 2rem; align-items: baseline;
+  padding-block: 1.5rem; border-top: 1px solid color-mix(in srgb, var(--ink) 25%, transparent);
+}
+.meta, .place, .dates { color: var(--soft); }
+.projects .meta { text-align: right; }
+
+/* CV */
+.cv {
+  display: grid; grid-template-columns: 1fr 2.2fr; gap: 3.5rem 2rem;
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+}
+.jobs { display: grid; gap: 2.25rem; }
+.jobs li { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
+.jobs .place + p { margin-top: .6rem; }
+.download { grid-column: 2; }
+
+/* Contact */
+.contact { background: var(--ink); color: var(--paper); padding-block: clamp(3.5rem, 8vw, 6rem); }
+.contact h2 { max-width: 18ch; font-size: clamp(2.2rem, 5vw, 3.5rem); }
+.contact ul { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin-top: 2.5rem; font-size: 1.15rem; }
+.contact a { display: inline-block; padding-block: .4rem; text-decoration-color: var(--gold); }
+.contact a:hover { color: var(--gold); }
+.contact :focus-visible { outline-color: var(--gold); }
+
+@media (max-width: 48rem) {
+  .intro, .feature, .cv, .projects li { grid-template-columns: 1fr; }
+  .portrait { grid-column: 1; grid-row: auto; max-width: 20rem; }
+  .projects .meta { text-align: left; }
+  .cv { gap: 1.75rem; }
+  .cv .jobs + h2 { margin-top: 2rem; }
+  .download { grid-column: 1; }
+}
+@media (max-width: 34rem) {
+  .jobs li { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media print {
+  .site-header nav, .placeholder { display: none; }
+}
