@@ -60,25 +60,35 @@ nav a:hover { text-decoration: underline; }
 .email p { margin-left: 1.75rem; font-size: .85rem; line-height: 1.4; color: var(--tint); }
 
 /* Main column */
-main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem); }
+main { width: 100%; max-width: 72rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem); }
 .section { padding-block: clamp(2.25rem, 5vw, 3.5rem); }
 .section + .section { border-top: 1px solid var(--line); }
 .section h2 { margin-bottom: 1.5rem; }
 .about { display: grid; gap: 1rem; }
 .research { display: grid; gap: 1rem; margin-top: 2.25rem; }
 .research ul { display: grid; gap: .75rem; max-width: 62ch; padding-left: 1.25rem; list-style: disc; }
-.research .interests { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .4rem 2.5rem; max-width: none; }
+.research .interests { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .4rem 2.5rem; max-width: 50rem; }
 .research li::marker { color: var(--accent); }
 .entries { display: grid; gap: 2.25rem; }
 .entries > li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
-.projects { gap: 3rem; }
-.projects p + p, .projects ul { margin-top: .75rem; }
-.projects > li { align-items: start; }
-.projects img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; margin-bottom: 1.25rem; border-radius: 6px; }
-.projects .place { margin-top: .25rem; }
-.projects ul { display: grid; gap: .35rem; max-width: 62ch; padding-left: 1.25rem; list-style: disc; }
-.projects ul + p { margin-top: 1rem; }
+
+/* Projects: image left, text right; stacked when the column is narrow. */
+#projects { container-type: inline-size; }
+.projects > li { padding-block: 1.75rem; border-top: 1px solid var(--line); }
+.projects > li:first-child { padding-top: 0; border-top: 0; }
+.projects > li:last-child { padding-bottom: 0; }
+.projects img { display: block; width: 100%; max-width: 26rem; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 1rem; border-radius: 4px; }
+.projects p, .projects ul { max-width: none; line-height: 1.5; }
+.projects p + p { margin-top: .5rem; }
+.projects ul { margin-top: .15rem; padding-left: 1.15rem; list-style: disc; }
+.projects ul + p { margin-top: .6rem; }
+.projects ul ~ p + p { margin-top: .15rem; }
 .projects li::marker { color: var(--accent); }
+@container (min-width: 36rem) {
+  .projects > li { display: grid; grid-template-columns: clamp(15rem, 32cqi, 16.25rem) minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+  .projects img { margin: .3rem 0 0; }
+}
+
 .dates, .place { color: var(--soft); }
 .place + p { margin-top: .5rem; }
 
