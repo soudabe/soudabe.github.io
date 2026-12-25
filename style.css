@@ -48,8 +48,6 @@ body { display: grid; grid-template-columns: 18rem minmax(0, 1fr); }
 }
 .sidebar a { display: inline-block; padding-block: .35rem; color: inherit; }
 .sidebar :focus-visible { outline-color: var(--paper); }
-.portrait { flex: none; width: 8rem; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
-.placeholder { display: grid; place-items: center; background: var(--tint); color: var(--soft); }
 .identity p { margin-top: .4rem; color: var(--tint); }
 nav { display: grid; justify-items: start; }
 nav a { font-size: 1.05rem; text-decoration: none; }
@@ -87,9 +85,7 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 /* Phones and small tablets: the sidebar becomes a header at the top. */
 @media (max-width: 52rem) {
   body { grid-template-columns: minmax(0, 1fr); }
-  .sidebar { position: static; height: auto; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1rem 1.25rem; padding: 1.5rem 1.25rem; }
-  .portrait { width: 6rem; }
-  nav, .links { grid-column: 1 / -1; }
+  .sidebar { position: static; height: auto; display: grid; gap: 1rem; padding: 1.5rem 1.25rem; }
   nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
   .links { margin-top: 0; padding-top: .75rem; border-top: 1px solid var(--soft); }
 }
@@ -101,5 +97,5 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
   body { display: block; }
   .sidebar { position: static; height: auto; padding: 0; background: none; color: var(--ink); }
   .identity p { color: var(--soft); }
-  nav, .placeholder { display: none; }
+  nav { display: none; }
 }
