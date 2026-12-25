@@ -6,7 +6,8 @@
   <title>Soudabeh Bolouri</title>
   <meta name="description" content="Soudabeh Bolouri is a Ph.D. candidate in Computer Science at the University of Wyoming.">
   <link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=60f30f03">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css?v=ad041b55">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -234,6 +235,31 @@
     </section>
   </main>
   <script>
+    // Show one section at a time, chosen by the menu (#about, #projects, ...).
+    const sections = [...document.querySelectorAll('main > section')];
+    const menu = [...document.querySelectorAll('nav a')];
+    const siteName = document.title;
+    function showSection(id) {
+      for (const section of sections) section.classList.toggle('active', section.id === id);
+      for (const link of menu) {
+        if (link.hash === '#' + id) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      }
+      const heading = document.querySelector('#' + id + ' h2');
+      document.title = id === 'about' ? siteName : heading.textContent + ' | ' + siteName;
+      return heading;
+    }
+    const requested = () => sections.find((section) => '#' + section.id === location.hash);
+    showSection((requested() || sections[0]).id);
+    window.addEventListener('hashchange', () => {
+      const section = requested() || (location.hash === '' && sections[0]);
+      if (!section) return;
+      const heading = showSection(section.id);
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+    });
+
     // Clicking the email address also copies it, for visitors without an email app.
     const email = document.querySelector('.email a');
     const status = document.querySelector('.email [role="status"]');
