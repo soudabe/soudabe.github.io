@@ -54,10 +54,12 @@ body { display: grid; grid-template-columns: 18rem minmax(0, 1fr); }
 nav { display: grid; justify-items: start; }
 nav a { font-size: 1.05rem; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
-.links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: auto; }
+.links { display: grid; justify-items: start; margin-top: auto; }
+.links a { display: inline-flex; align-items: center; gap: .6rem; font-size: .95rem; text-decoration: none; }
+.links a:hover span { text-decoration: underline; }
+.links svg { flex: none; width: 1.15rem; height: 1.15rem; fill: currentColor; }
 
-.email { flex-basis: 100%; }
-.email span { display: block; min-height: 1.4em; font-size: .9rem; line-height: 1.4; color: var(--tint); }
+.email p { margin-left: 1.75rem; font-size: .85rem; line-height: 1.4; color: var(--tint); }
 
 /* Main column */
 main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem); }
