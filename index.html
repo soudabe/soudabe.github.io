@@ -6,10 +6,9 @@
   <title>Soudabeh Bolouri</title>
   <meta name="description" content="Soudabeh Bolouri is a PhD candidate in Computer Science at the University of Wyoming.">
   <link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0a66eefd">
+  <link rel="stylesheet" href="style.css?v=36df819b">
 </head>
 <body>
-  <!-- PLACEHOLDER TEXT: the remaining titles, dates and descriptions below still need real content. -->
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="sidebar">
@@ -23,6 +22,7 @@
     <nav aria-label="Main">
       <a href="#about">About</a>
       <a href="#publications">Publications</a>
+      <a href="#talks">Talk</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
     </nav>
@@ -44,102 +44,108 @@
       </div>
       <div class="research">
         <h3>Machine Learning for Human–Computer Interaction</h3>
-        <p>My research applies machine learning to human–computer interaction, with an emphasis on using brain signals to verify a person’s identity. I combine electroencephalography (EEG), signal processing, cognitive task design and machine learning to develop authentication systems that are secure and practical to use.</p>
+        <p>My research applies machine learning to human–computer interaction, with an emphasis on secure and usable EEG-based user authentication, the subject of my dissertation. I combine electroencephalography (EEG), signal processing, cognitive task design and machine learning to verify a person’s identity from their brain responses.</p>
         <ul>
-          <li><strong>EEG-based authentication:</strong> event-related potentials, feature engineering and ensemble learning to distinguish genuine users from impostors by their brain responses.</li>
-          <li><strong>Cognitive and memory-driven biometrics:</strong> mental and recognition tasks that draw out brainwave patterns individual to each person, evaluated over multiple sessions to study reliability over time.</li>
-          <li><strong>Speech movement analysis:</strong> machine learning methods that measure speech movements from video, compared with optical motion capture and tested at fast speech rates.</li>
+          <li><strong>EEG-based authentication:</strong> P300 and N400 brain responses, signal denoising and ensemble learning to distinguish registered users from impostors, with an average equal error rate of 2.53% on recordings from 38 people.</li>
+          <li><strong>Cognitive and memory-driven biometrics:</strong> a study of 34 participants recorded in two sessions at least seven days apart. Brain responses to familiar words identified the genuine user with a mean accuracy of 84.07% across sessions.</li>
+          <li><strong>Speech movement analysis:</strong> machine learning methods that measure speech movements from webcam video, compared with laboratory motion capture, including at fast speech rates.</li>
         </ul>
-        <p>My goal is to turn signals from the brain and body into dependable tools that strengthen digital security and make health-related assessment more accessible.</p>
+        <p>My goal is to develop human–computer interaction technologies that make computer systems more secure and health-related measurement more accessible.</p>
+        <p>My EEG research is supported by <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2340997">National Science Foundation CAREER Award No. 2340997</a> (Principal Investigator: Dr. Diksha Shukla).</p>
       </div>
     </section>
 
     <section class="section" id="publications">
       <h2>Publications</h2>
-      <div>
-        <ol class="entries">
-          <li>
-            <p class="dates">2025</p>
-            <div>
-              <h3>Cognitive and memory-driven EEG-based authentication: A multi-session approach to secure biometric systems</h3>
-              <p class="place">IEEE International Conference on Automatic Face &amp; Gesture Recognition</p>
-              <p>Conference paper, first author</p>
-            </div>
-          </li>
-          <li>
-            <p class="dates">2024</p>
-            <div>
-              <h3>An EEG-based user authentication system using event-related potentials and ensemble learning</h3>
-              <p class="place">Cyber Awareness and Research Symposium</p>
-              <p>Conference paper, first author</p>
-            </div>
-          </li>
-          <li>
-            <p class="dates">2026</p>
-            <div>
-              <h3>Machine Learning Precision in Quantifying Speech Kinematics Across Fast Speech Rates</h3>
-              <p class="place">Conference on Motor Speech</p>
-              <p>Abstract, co-author</p>
-            </div>
-          </li>
-          <li>
-            <p class="dates">2025</p>
-            <div>
-              <h3>Development of remote speech kinematics: A comparison between optical motion capture and machine-learning techniques</h3>
-              <p class="place">ASHA Convention</p>
-              <p>Abstract, co-author</p>
-            </div>
-          </li>
-        </ol>
-      </div>
+      <ol class="entries">
+        <li>
+          <p class="dates">2025</p>
+          <div>
+            <h3><a href="https://doi.org/10.1109/FG61629.2025.11099243">Cognitive and Memory-Driven EEG-Based Authentication: A Multi-Session Approach to Secure Biometric Systems</a></h3>
+            <p class="place">IEEE International Conference on Automatic Face and Gesture Recognition (FG)</p>
+            <p><strong>S. Bolouri</strong>, D. Shukla</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2024</p>
+          <div>
+            <h3><a href="https://doi.org/10.1109/CARS61786.2024.10778891">An EEG-Based User Authentication System Using Event-Related Potentials and Ensemble Learning</a></h3>
+            <p class="place">IEEE Cyber Awareness and Research Symposium (CARS)</p>
+            <p><strong>S. Bolouri</strong>, D. Shukla</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2026</p>
+          <div>
+            <h3>Precision of Remote Speech Kinematic Measurement during Clear and Loud Speech</h3>
+            <p class="place">ASHA Convention (abstract)</p>
+            <p>A. Nelson, <strong>S. Bolouri</strong>, D. Shukla, A. Fullenkamp, Z. Kriegel</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2026</p>
+          <div>
+            <h3>Machine Learning Precision in Quantifying Speech Kinematics Across Fast Speech Rates</h3>
+            <p class="place">Conference on Motor Speech (abstract, poster)</p>
+            <p>Z. Kriegel, <strong>S. Bolouri</strong>, D. Shukla, A. Gregory, A. Fullenkamp</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2025</p>
+          <div>
+            <h3>Development of Remote Speech Kinematics: A Comparison between Optical Motion Capture and Machine-Learning Techniques</h3>
+            <p class="place">ASHA Convention (abstract, poster)</p>
+            <p>A. Gregory, <strong>S. Bolouri</strong>, Z. Kriegel, D. Shukla, A. Fullenkamp</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="talks">
+      <h2>Invited talk</h2>
+      <ol class="entries">
+        <li>
+          <p class="dates">April 2026</p>
+          <div>
+            <h3><a href="https://www.colorado.edu/atlas/atlas-colloquium">Advancing Secure and Practical EEG-Based User Authentication Systems</a></h3>
+            <p class="place">ATLAS Colloquium, University of Colorado Boulder</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <section class="section" id="experience">
       <h2>Experience</h2>
-      <div>
-        <ol class="entries">
-          <li>
-            <p class="dates">Year to present</p>
-            <div>
-              <h3>Job title</h3>
-              <p class="place">Organization, City</p>
-              <p>Your main responsibilities and one result that shows your impact.</p>
-            </div>
-          </li>
-          <li>
-            <p class="dates">Year to year</p>
-            <div>
-              <h3>Job title</h3>
-              <p class="place">Organization, City</p>
-              <p>Your main responsibilities and one result that shows your impact.</p>
-            </div>
-          </li>
-        </ol>
-        <!-- With a PDF: uncomment this and add the file as cv.pdf.
-        <p class="download"><a href="cv.pdf">Download full CV (PDF)</a></p> -->
-      </div>
+      <ol class="entries">
+        <li>
+          <p class="dates">Present</p>
+          <div>
+            <h3>Doctoral Researcher</h3>
+            <p class="place">Electrical Engineering and Computer Science, University of Wyoming</p>
+            <p>I design and run EEG studies, develop machine learning methods and analyze the results in Dr. Diksha Shukla’s laboratory. I also build the video analysis for a collaborative speech measurement project.</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <section class="section" id="education">
       <h2>Education</h2>
-      <div>
-        <ol class="entries">
-          <li>
-            <p class="dates">In progress</p>
-            <div>
-              <h3>PhD in Computer Science</h3>
-              <p class="place">Electrical Engineering and Computer Science, University of Wyoming</p>
-            </div>
-          </li>
-          <li>
-            <p class="dates">Year to year</p>
-            <div>
-              <h3>Degree and subject</h3>
-              <p class="place">University, City</p>
-            </div>
-          </li>
-        </ol>
-      </div>
+      <ol class="entries">
+        <li>
+          <p class="dates">In progress</p>
+          <div>
+            <h3>PhD in Computer Science</h3>
+            <p class="place">Electrical Engineering and Computer Science, University of Wyoming</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">2020</p>
+          <div>
+            <h3>M.S. in Computer Science, Intelligent Systems</h3>
+            <p class="place">Shahid Bahonar University of Kerman</p>
+          </div>
+        </li>
+      </ol>
     </section>
   </main>
   <script>

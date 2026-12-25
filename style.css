@@ -74,7 +74,6 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 .entries li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
 .dates, .place { color: var(--soft); }
 .place + p { margin-top: .5rem; }
-.download { margin-top: 2rem; }
 
 /* Phones and small tablets: the sidebar becomes a header at the top. */
 @media (max-width: 52rem) {
