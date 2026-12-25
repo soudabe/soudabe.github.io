@@ -6,7 +6,7 @@
   <title>Soudabeh Bolouri</title>
   <meta name="description" content="Soudabeh Bolouri is a Ph.D. candidate in Computer Science at the University of Wyoming.">
   <link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=edf5df49">
+  <link rel="stylesheet" href="style.css?v=20290f30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,6 +21,7 @@
     </div>
     <nav aria-label="Main">
       <a href="#about">About</a>
+      <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#talks">Talk</a>
       <a href="#experience">Experience</a>
@@ -56,6 +57,107 @@
           <li>Digital Health Technologies</li>
         </ul>
       </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <ol class="entries projects">
+        <li>
+          <p class="dates">01</p>
+          <div>
+            <h3>EEG-Based Biometric Authentication</h3>
+            <p class="place">Neural Signal Processing · Machine Learning · Biometric Security</p>
+            <p>This project investigates the use of brain activity as a biometric modality for secure user authentication. The primary objective is to develop reliable authentication methods that remain effective over time despite the inherent variability of EEG signals.</p>
+            <p>My work encompasses the complete experimental and computational pipeline, from human-participant study design and EEG acquisition to signal preprocessing, feature engineering, identity representation, and biometric performance evaluation.</p>
+            <p><strong>Key contributions:</strong></p>
+            <ul>
+              <li>Designed and conducted EEG experiments using cognitive and visual stimuli.</li>
+              <li>Developed preprocessing pipelines for artifact removal, signal denoising, and epoch extraction.</li>
+              <li>Investigated spectral, temporal, spatial, and functional connectivity features for neural identity representation.</li>
+              <li>Developed machine learning and shared embedding approaches for cross-session authentication.</li>
+              <li>Evaluated authentication performance under different enrollment and verification conditions.</li>
+              <li>Investigated security vulnerabilities, including replay and adaptive authentication attacks.</li>
+            </ul>
+            <p><strong>Technologies:</strong> Python, MNE-Python, SciPy, NumPy, scikit-learn, EEG, Machine Learning, Signal Processing</p>
+            <p><strong>Funding:</strong> National Science Foundation (NSF) CAREER Award No. 2340997.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">02</p>
+          <div>
+            <h3>Cognitive and Memory-Driven Neural Biometrics</h3>
+            <p class="place">Cognitive Computing · EEG · Human–Computer Interaction</p>
+            <p>This project explores how individual differences in brain responses to cognitive tasks and memory-related stimuli can be leveraged for biometric recognition.</p>
+            <p>The research investigates neural responses associated with visual congruency, semantic processing, and familiar versus unfamiliar information, with particular attention to the temporal stability of these responses.</p>
+            <p><strong>Key contributions:</strong></p>
+            <ul>
+              <li>Designed experimental paradigms involving color-word congruency and memory recognition.</li>
+              <li>Conducted a longitudinal EEG study involving 34 participants across two recording sessions.</li>
+              <li>Extracted frequency-domain, time-frequency, autoregressive, and interhemispheric connectivity features.</li>
+              <li>Investigated the discriminative properties of different cognitive stimuli.</li>
+              <li>Achieved a mean cross-session authentication accuracy of 84.07% using responses to familiar words.</li>
+            </ul>
+            <p><strong>Technologies:</strong> Python, PsychoPy, EEG, Digital Signal Processing, Feature Engineering, Machine Learning</p>
+            <p><strong>Presented at:</strong> IEEE International Conference on Automatic Face and Gesture Recognition (FG 2025).</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">03</p>
+          <div>
+            <h3>EEG-Based Identity Recognition in Virtual Reality</h3>
+            <p class="place">Virtual Reality · Deep Learning · Neural Biometrics</p>
+            <p>This project investigates neural identity recognition in immersive virtual environments using EEG responses elicited by familiar, unfamiliar, and visually similar faces.</p>
+            <p>The research examines whether individual-specific neural patterns can be learned directly from EEG recordings using deep learning and how stimulus familiarity influences biometric performance.</p>
+            <p><strong>Key contributions:</strong></p>
+            <ul>
+              <li>Investigated EEG responses to different categories of facial stimuli in virtual environments.</li>
+              <li>Developed convolutional neural network architectures for EEG-based identity verification.</li>
+              <li>Compared neural representations across different stimulus categories.</li>
+              <li>Evaluated deep learning approaches using biometric verification metrics.</li>
+            </ul>
+            <p><strong>Technologies:</strong> EEG, Virtual Reality, Python, Deep Learning, Convolutional Neural Networks</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">04</p>
+          <div>
+            <h3>Markerless Speech Movement Analysis</h3>
+            <p class="place">Computer Vision · Speech Science · Digital Health</p>
+            <p>This NIH-funded interdisciplinary project investigates camera-based methods for quantifying articulatory movements during speech, with the broader goal of making speech assessment more accessible outside specialized laboratory environments.</p>
+            <p>My work focuses on computational analysis of lip and jaw movements captured through conventional video recordings and their comparison with laboratory motion capture measurements.</p>
+            <p><strong>Key contributions:</strong></p>
+            <ul>
+              <li>Developed computational pipelines for analyzing lip and jaw movement trajectories.</li>
+              <li>Investigated articulatory movement patterns under habitual, loud, and clear speech conditions.</li>
+              <li>Quantified articulatory working space using geometric methods.</li>
+              <li>Applied Dynamic Time Warping (DTW) to compare movement trajectories.</li>
+              <li>Investigated camera-based movement measurement across different speech tasks and speaking rates.</li>
+              <li>Collaborated with speech-language researchers on experimental analysis and interpretation.</li>
+            </ul>
+            <p><strong>Technologies:</strong> Python, Computer Vision, Time-Series Analysis, Dynamic Time Warping, Computational Geometry, Statistical Analysis</p>
+            <p><strong>Funding:</strong> National Institutes of Health (NIH).</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">05</p>
+          <div>
+            <h3>Web-Based Speech Assessment Platform</h3>
+            <p class="place">Research Software Engineering · Computer Vision · Digital Health</p>
+            <p>This project focuses on developing a web-based platform for collecting and analyzing speech-related facial movements using standard webcams and microphones.</p>
+            <p>The platform aims to simplify research data collection and reduce dependence on specialized motion capture equipment.</p>
+            <p><strong>Key contributions:</strong></p>
+            <ul>
+              <li>Developed the initial version of a browser-based speech research application.</li>
+              <li>Integrated facial movement tracking and audiovisual data collection.</li>
+              <li>Designed researcher-facing workflows for conducting experimental sessions.</li>
+              <li>Implemented browser-based camera and microphone functionality.</li>
+              <li>Supported application deployment and coordinated testing with interdisciplinary research collaborators.</li>
+            </ul>
+            <p><strong>Technologies:</strong> Web Development, Computer Vision, Facial Landmark Tracking, JavaScript, Research Software Engineering</p>
+            <p><strong>Status:</strong> Under development.</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <section class="section" id="publications">

@@ -72,7 +72,13 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 .research .interests { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .4rem 2.5rem; max-width: none; }
 .research li::marker { color: var(--accent); }
 .entries { display: grid; gap: 2.25rem; }
-.entries li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
+.entries > li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
+.projects { gap: 3rem; }
+.projects p + p, .projects ul { margin-top: .75rem; }
+.projects .place { margin-top: .25rem; }
+.projects ul { display: grid; gap: .35rem; max-width: 62ch; padding-left: 1.25rem; list-style: disc; }
+.projects ul + p { margin-top: 1rem; }
+.projects li::marker { color: var(--accent); }
 .dates, .place { color: var(--soft); }
 .place + p { margin-top: .5rem; }
 
@@ -86,7 +92,7 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
   .links { margin-top: 0; padding-top: .75rem; border-top: 1px solid var(--soft); }
 }
 @media (max-width: 34rem) {
-  .entries li { grid-template-columns: 1fr; }
+  .entries > li { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
