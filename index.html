@@ -12,33 +12,38 @@
   <!-- PLACEHOLDER TEXT: all names, titles, dates and descriptions below still need real content. -->
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="name" href="#top">Your Name</a>
-      <nav aria-label="Main">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <header class="sidebar">
+    <!-- With a photo: replace this div with
+         <img class="portrait" src="images/portrait.jpg" alt="Portrait of Your Name"> -->
+    <div class="portrait placeholder">Your photo</div>
+    <div class="identity">
+      <h1>Your Name</h1>
+      <p>Your profession and field</p>
     </div>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+    </nav>
+    <!-- Replace each # with the real address, e.g. mailto:you@example.com -->
+    <ul class="links" id="contact" aria-label="Contact">
+      <li><a href="#contact">Email</a></li>
+      <li><a href="#contact">LinkedIn</a></li>
+      <li><a href="#contact">GitHub</a></li>
+    </ul>
   </header>
 
   <main id="main">
-    <section class="intro wrap" id="top">
-      <!-- With a photo: replace this div with
-           <img class="portrait" src="images/portrait.jpg" alt="Portrait of Your Name"> -->
-      <div class="portrait placeholder">Your photo</div>
-      <div>
-        <h1>Your Name</h1>
-        <p class="role">Your profession and field</p>
+    <section class="section" id="about">
+      <h2>About</h2>
+      <div class="about">
         <p>A short introduction: who you are, the work you do now and what you specialize in. Two or three sentences are enough.</p>
         <p>A little background: where you trained or worked before, and where you are based.</p>
-        <p class="actions"><a class="button" href="#contact">Get in touch</a> <a href="#work">See selected work</a></p>
       </div>
     </section>
 
-    <section class="section wrap" id="work">
+    <section class="section" id="work">
       <h2>Selected work</h2>
       <div>
         <ol class="entries">
@@ -70,7 +75,7 @@
       </div>
     </section>
 
-    <section class="section wrap" id="experience">
+    <section class="section" id="experience">
       <h2>Experience</h2>
       <div>
         <ol class="entries">
@@ -96,7 +101,7 @@
       </div>
     </section>
 
-    <section class="section wrap" id="education">
+    <section class="section" id="education">
       <h2>Education</h2>
       <div>
         <ol class="entries">
@@ -117,22 +122,6 @@
         </ol>
       </div>
     </section>
-
   </main>
-
-  <footer class="contact" id="contact">
-    <div class="section wrap">
-      <h2>Contact</h2>
-      <div>
-        <p>For work inquiries and collaborations, please get in touch.</p>
-        <!-- Replace each # with the real address, e.g. mailto:you@example.com -->
-        <ul>
-          <li><a href="#contact">Email</a></li>
-          <li><a href="#contact">LinkedIn</a></li>
-          <li><a href="#contact">GitHub</a></li>
-        </ul>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>
