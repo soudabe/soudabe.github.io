@@ -66,9 +66,10 @@ main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem
 .section { padding-block: clamp(2.25rem, 5vw, 3.5rem); }
 .section + .section { border-top: 1px solid var(--line); }
 .section h2 { margin-bottom: 1.5rem; }
-.about { display: grid; gap: 1rem; font-size: 1.1rem; }
+.about { display: grid; gap: 1rem; }
 .research { display: grid; gap: 1rem; margin-top: 2.25rem; }
 .research ul { display: grid; gap: .75rem; max-width: 62ch; padding-left: 1.25rem; list-style: disc; }
+.research .interests { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .4rem 2.5rem; max-width: none; }
 .research li::marker { color: var(--accent); }
 .entries { display: grid; gap: 2.25rem; }
 .entries li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1.5rem; align-items: baseline; }
