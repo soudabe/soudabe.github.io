@@ -6,7 +6,7 @@
   <title>Soudabe Bolouri</title>
   <meta name="description" content="Portfolio of Soudabe Bolouri.">
   <link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=1ca22654">
+  <link rel="stylesheet" href="style.css?v=093c9311">
 </head>
 <body>
   <!-- PLACEHOLDER TEXT: the profession, titles, dates and descriptions below still need real content. -->
@@ -28,7 +28,10 @@
     </nav>
     <!-- Replace each # with the real address, e.g. mailto:you@example.com -->
     <ul class="links" id="contact" aria-label="Contact">
-      <li><a href="mailto:soudabe.bolouri@gmail.com">Email</a></li>
+      <li class="email">
+        <a href="mailto:soudabe.bolouri@gmail.com">soudabe.bolouri@gmail.com</a>
+        <span role="status"></span>
+      </li>
       <li><a href="https://www.linkedin.com/in/soudabebolouri/">LinkedIn</a></li>
       <li><a href="https://scholar.google.com/citations?user=ChwsDCwAAAAJ&amp;hl=en">Google Scholar</a></li>
       <li><a href="#contact">GitHub</a></li>
@@ -124,5 +127,17 @@
       </div>
     </section>
   </main>
+  <script>
+    // Clicking the email address also copies it, for visitors without an email app.
+    const email = document.querySelector('.email a');
+    const status = document.querySelector('.email [role="status"]');
+    email.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email.textContent);
+        status.textContent = 'Address copied';
+        setTimeout(() => { status.textContent = ''; }, 4000);
+      } catch { /* The address is still visible to copy by hand. */ }
+    });
+  </script>
 </body>
 </html>

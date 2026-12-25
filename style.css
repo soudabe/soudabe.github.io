@@ -43,18 +43,21 @@ a:hover { text-decoration-thickness: 2px; }
 body { display: grid; grid-template-columns: 18rem minmax(0, 1fr); }
 .sidebar {
   position: sticky; top: 0; height: 100vh; overflow-y: auto;
-  display: flex; flex-direction: column; gap: 1.5rem; padding: 2.5rem 2rem;
+  display: flex; flex-direction: column; gap: 1.25rem; padding: 2rem;
   background: var(--ink); color: var(--paper);
 }
 .sidebar a { display: inline-block; padding-block: .35rem; color: inherit; }
 .sidebar :focus-visible { outline-color: var(--paper); }
-.portrait { flex: none; width: 9rem; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.portrait { flex: none; width: 8rem; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 .placeholder { display: grid; place-items: center; background: var(--tint); color: var(--soft); }
 .identity p { margin-top: .4rem; color: var(--tint); }
 nav { display: grid; justify-items: start; }
 nav a { font-size: 1.05rem; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: auto; }
+
+.email { flex-basis: 100%; }
+.email span { display: block; min-height: 1.4em; font-size: .9rem; line-height: 1.4; color: var(--tint); }
 
 /* Main column */
 main { width: 100%; max-width: 58rem; padding-inline: clamp(1.25rem, 5vw, 4.5rem); }
